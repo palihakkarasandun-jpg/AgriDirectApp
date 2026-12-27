@@ -1,8 +1,25 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
-    <style name="Base.Theme.AgriDirectApp" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    <!-- Base application theme (Futuristic Dark-Emerald) -->
+    <style name="Base.Theme.AgriDirectApp" parent="Theme.Material3.Dark.NoActionBar">
+        <!-- Brand colors -->
+        <item name="colorPrimary">@color/emerald_neon</item>
+        <item name="colorOnPrimary">@color/bg_dark_slate</item>
+        <item name="colorPrimaryContainer">@color/emerald_soft</item>
+        <item name="colorOnPrimaryContainer">@color/emerald_neon</item>
+
+        <!-- Backgrounds & Surfaces -->
+        <item name="android:windowBackground">@color/bg_dark_slate</item>
+        <item name="colorSurface">@color/surface_card</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+
+        <!-- Status & Navigation Bars -->
+        <item name="android:statusBarColor">@color/bg_dark_slate</item>
+        <item name="android:navigationBarColor">@color/bg_dark_slate</item>
+        <item name="android:windowLightStatusBar">false</item>
+
+        <!-- Text colors -->
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
     </style>
 
     <style name="Theme.AgriDirectApp" parent="Base.Theme.AgriDirectApp" />

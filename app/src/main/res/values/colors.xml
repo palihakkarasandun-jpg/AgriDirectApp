@@ -1,5 +1,26 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <!-- Futuristic Dark-Emerald Backgrounds & Surfaces -->
+    <color name="bg_dark_slate">#0B1310</color>
+    <color name="surface_card">#14211C</color>
+    <color name="surface_card_elevated">#1A2C25</color>
+    <color name="stroke_subtle">#253D33</color>
+
+    <!-- Brand Accents -->
+    <color name="emerald_neon">#00E676</color>
+    <color name="emerald_soft">#1F3D2E</color>
+    <color name="emerald_pressed">#00C853</color>
+
+    <!-- Typography -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#9EAEA5</color>
+    <color name="text_muted">#6E8277</color>
+
+    <!-- Status & Ratings -->
+    <color name="star_amber">#FFC107</color>
+    <color name="danger_red">#FF5252</color>
+
+    <!-- Default aliases -->
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
 </resources>
