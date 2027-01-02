@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "972760357767",
+    "project_id": "agridirectapp-8ba07",
+    "storage_bucket": "agridirectapp-8ba07.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:972760357767:android:89bac687aa916603125122",
+        "android_client_info": {
+          "package_name": "com.nibm.agridirectapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCmDAKk9Bx4LQ8iV1cwXuln5pC5Vc1z9LU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
